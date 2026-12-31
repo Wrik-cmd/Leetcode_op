@@ -125,4 +125,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Wrik-cmd/Leetcode_op/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Wrik-cmd/Leetcode_op/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
